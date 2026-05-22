@@ -1,0 +1,35 @@
+.agents-page { padding: 40px 0 80px; }
+.agents-header { margin-bottom: 48px; }
+.agents-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin-bottom: 64px; }
+
+.agent-card-full {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 32px 28px;
+  display: flex; flex-direction: column; gap: 14px;
+  transition: var(--transition);
+}
+.agent-card-full:hover { border-color: rgba(201,168,76,0.35); transform: translateY(-4px); box-shadow: var(--shadow-md); }
+
+.agent-card-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.agent-avatar-lg {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 700; color: #0a0a0b; overflow: hidden;
+}
+.agent-avatar-lg img { width: 100%; height: 100%; object-fit: cover; }
+.agent-full-name { font-size: 18px; font-weight: 600; color: var(--text-primary); }
+.agent-full-bio { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+.agent-contact { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.agent-contact-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); text-decoration: none; transition: var(--transition); }
+.agent-contact-item:hover { color: var(--gold); }
+.agent-since { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.8px; margin-top: 4px; }
+
+.agents-cta { border-radius: var(--radius-lg); overflow: hidden; }
+.agents-cta-inner {
+  background: linear-gradient(135deg, rgba(201,168,76,0.08), var(--bg-secondary));
+  border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius-lg);
+  padding: 60px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px;
+}
+.agents-cta-inner h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 400; }
+.agents-cta-inner p { color: var(--text-secondary); font-size: 15px; }
